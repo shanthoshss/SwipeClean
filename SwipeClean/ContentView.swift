@@ -1,5 +1,6 @@
 import Photos
 import SwiftUI
+import UIKit
 
 struct ContentView: View {
     @EnvironmentObject var store: PhotoStore
