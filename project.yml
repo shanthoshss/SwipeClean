@@ -1,0 +1,28 @@
+name: SwipeClean
+options:
+  bundleIdPrefix: com.shanthoshss
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  SwipeClean:
+    type: application
+    platform: iOS
+    sources:
+      - SwipeClean
+    info:
+      path: SwipeClean/Info.plist
+      properties:
+        CFBundleDisplayName: SwipeClean
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSPhotoLibraryUsageDescription: "SwipeClean shows your photos so you can swipe to keep or delete them. Nothing is deleted until you confirm."
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shanthoshss.swipeclean
+        TARGETED_DEVICE_FAMILY: "1"
